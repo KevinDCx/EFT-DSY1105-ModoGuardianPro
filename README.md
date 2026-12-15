@@ -106,3 +106,5 @@ Aplicación móvil desarrollada en Kotlin con Jetpack Compose bajo arquitectura 
 
 &#x20;  git clone \[https://github.com/AmaruCornejo095/AppModoGuardianKevinAmaru.git](https://github.com/AmaruCornejo095/AppModoGuardianKevinAmaru.git)
 
+
+
